@@ -24,7 +24,7 @@
 
 ### 🚀 About Me
 
-- 🎓 **Education:** 3rd Year B.Tech in **Computer Technology** at YCCE, Nagpur with a Multidisciplinary Minor in **Data Science** (CGPA: **8.4**).
+- 🎓 **Education:** 3rd Year B.Tech in **Computer Technology** at YCCE, Nagpur with a Multidisciplinary Minor in **Data Science**.
 - 📊 **Specialization:** End-to-end **Data Analytics**, Database Management, Business Intelligence, and Predictive Modeling.
 - 🏛️ **Leadership:** Event Organizer for intercollegiate competitions; Participant at Parliamentary Debate & MUN delegate.
 - 🎹 **Music:** Pianist, arranging and recording piano covers on [YouTube](https://www.youtube.com/@samyak_pusate).
